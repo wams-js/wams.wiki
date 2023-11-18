@@ -97,6 +97,7 @@ sequenceDiagram
     participant ws as WorkSpace
     actor user
 
+    user ->> cc : Clicks or touches inside the app's element
     cc ->> sc : transmit pointer event with (clientX, clientY)
     sc ->> sv : transform (clientX, clientY) to view coordinates
     sv ->> sc : (viewX, viewY)
